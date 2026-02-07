@@ -1,6 +1,6 @@
 {
   "name": "@iflow-mcp/systemprompt-systemprompt-mcp-server",
-  "version": "0.01",
+  "version": "0.0.1",
   "description": "Coding Agent MCP server for orchestrating Claude Code CLI sessions to perform coding tasks.",
   "type": "module",
   "exports": {
